@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>إلى أميرتي هدى</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Aref+Ruqaa:wght@400;700&family=Reem+Kufi:wght@400;700&display=swap" rel="stylesheet">
+    
+    <style>
+        /* Royal Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 10px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #1a1a1a;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: linear-gradient(to bottom, #bf953f, #fcf6ba, #b38728);
+            border-radius: 5px;
+        }
+
+        body {
+            font-family: 'Amiri', serif;
+            background-color: #050505;
+            background-image: 
+                radial-gradient(circle at 50% 50%, rgba(128, 0, 32, 0.15) 0%, transparent 50%),
+                url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23d4af37' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+            color: #fff;
+            overflow-x: hidden;
+        }
+
+        .gold-text {
+            background: linear-gradient(to right, #bf953f, #fcf6ba, #b38728, #fbf5b7, #aa771c);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            text-shadow: 0px 0px 10px rgba(212, 175, 55, 0.3);
+        }
+
+        .gold-border {
+            border: 2px solid transparent;
+            border-image: linear-gradient(to right, #bf953f, #fcf6ba, #b38728) 1;
+            box-shadow: 0 0 15px rgba(191, 149, 63, 0.2);
+        }
+
+        .royal-card {
+            background: rgba(20, 20, 20, 0.85);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(212, 175, 55, 0.3);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+        }
+
+        .heart {
+            position: fixed;
+            font-size: 1.5rem;
+            top: -10vh;
+            transform: translateY(0);
+            animation: fall 4s linear forwards;
+            color: #800020; /* Royal Red */
+            z-index: 50;
+            opacity: 0;
+        }
+
+        @keyframes fall {
+            0% { transform: translateY(-10vh) rotate(0deg); opacity: 1; }
+            100% { transform: translateY(110vh) rotate(360deg); opacity: 0; }
+        }
+
+        .pulse-btn {
+            animation: pulse-gold 2s infinite;
+        }
+
+        @keyframes pulse-gold {
+            0% { box-shadow: 0 0 0 0 rgba(212, 175, 55, 0.7); }
+            70% { box-shadow: 0 0 0 15px rgba(212, 175, 55, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(212, 175, 55, 0); }
+        }
+
+        .reveal-text {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: all 1s ease-out;
+        }
+        .reveal-text.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Calligraphy Font Class */
+        .font-ruqaa {
+            font-family: 'Aref Ruqaa', serif;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col items-center justify-between">
+
+    <!-- Audio Player (Hidden/Auto) -->
+    <!-- Note: Autoplay policies usually require user interaction first -->
+    
+    <!-- Decorative Header -->
+    <header class="w-full p-6 flex justify-center items-center z-10 relative">
+        <div class="text-3xl text-[#d4af37] animate-pulse">
+            <i class="fas fa-crown"></i>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-4 flex-grow flex flex-col items-center justify-center text-center z-10 relative">
+        
+        <!-- Hero Section -->
+        <div class="mb-12 relative group cursor-default">
+            <h2 class="text-xl md:text-2xl text-gray-400 font-light mb-2 tracking-widest">إلى مولاتي</h2>
+            <h1 class="text-7xl md:text-9xl font-bold gold-text font-ruqaa mb-6 drop-shadow-lg transform transition duration-500 hover:scale-105">
+                هــدى
+            </h1>
+            <div class="h-1 w-32 bg-gradient-to-r from-transparent via-[#d4af37] to-transparent mx-auto"></div>
+        </div>
+
+        <!-- Message Card -->
+        <div id="message-card" class="royal-card p-8 md:p-12 rounded-xl max-w-2xl w-full transform transition hover:-translate-y-1 duration-300 relative overflow-hidden">
+            <!-- Decorative Corners -->
+            <div class="absolute top-0 left-0 w-8 h-8 border-t-2 border-l-2 border-[#d4af37]"></div>
+            <div class="absolute top-0 right-0 w-8 h-8 border-t-2 border-r-2 border-[#d4af37]"></div>
+            <div class="absolute bottom-0 left-0 w-8 h-8 border-b-2 border-l-2 border-[#d4af37]"></div>
+            <div class="absolute bottom-0 right-0 w-8 h-8 border-b-2 border-r-2 border-[#d4af37]"></div>
+
+            <p class="text-lg md:text-2xl leading-loose text-gray-200 reveal-text" id="love-letter">
+                يا سيدة قلبي وعرش فؤادي..<br>
+                في عينيكِ رأيتُ مملكتی، وفي ضحكتكِ وجدتُ سلامي.<br>
+                أنتِ النجمة التي تضيء سمائي، والتاج الذي يُزيّن أيامي.<br>
+                أحبكِ بكل لغات العالم، وبكل دقة في هذا القلب الذي ينبض باسمك.
+            </p>
+
+            <button onclick="rainHearts()" class="mt-8 px-8 py-3 bg-gradient-to-r from-[#800020] to-[#4a0012] text-[#d4af37] border border-[#d4af37] rounded-full font-bold text-xl hover:shadow-[0_0_20px_#d4af37] transition-all duration-300 pulse-btn flex items-center gap-3 mx-auto">
+                <span>أحبك</span>
+                <i class="fas fa-heart text-red-500 animate-bounce"></i>
+            </button>
+        </div>
+
+        <!-- Features/Memories Grid (Placeholder) -->
+        <div class="mt-16 grid grid-cols-1 md:grid-cols-3 gap-6 w-full max-w-4xl reveal-text">
+            <div class="royal-card p-6 rounded-lg text-center hover:bg-white/5 transition">
+                <i class="fas fa-gem text-3xl text-[#d4af37] mb-3"></i>
+                <h3 class="text-xl font-bold mb-2 text-[#d4af37]">جمالك</h3>
+                <p class="text-sm text-gray-400">نادرٌ كالماس، لا يُقدر بثمن.</p>
+            </div>
+            <div class="royal-card p-6 rounded-lg text-center hover:bg-white/5 transition">
+                <i class="fas fa-star text-3xl text-[#d4af37] mb-3"></i>
+                <h3 class="text-xl font-bold mb-2 text-[#d4af37]">روحك</h3>
+                <p class="text-sm text-gray-400">طاهرة، تنير الظلام من حولي.</p>
+            </div>
+            <div class="royal-card p-6 rounded-lg text-center hover:bg-white/5 transition">
+                <i class="fas fa-infinity text-3xl text-[#d4af37] mb-3"></i>
+                <h3 class="text-xl font-bold mb-2 text-[#d4af37]">حبنا</h3>
+                <p class="text-sm text-gray-400">قصة أبدية لا تعرف النهاية.</p>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Footer with Signature -->
+    <footer class="w-full py-8 mt-12 text-center relative z-10 border-t border-[#d4af37]/20">
+        <div class="text-[#d4af37] text-sm md:text-base font-ruqaa opacity-80">
+            <p class="mb-2">صُنع بكل حب لعيونك</p>
+            <p class="text-lg font-bold">من إعداد قيس جازي</p>
+        </div>
+    </footer>
+
+    <script>
+        // Reveal text animation on scroll/load
+        document.addEventListener('DOMContentLoaded', () => {
+            const reveals = document.querySelectorAll('.reveal-text');
+            
+            const revealOnScroll = () => {
+                reveals.forEach(element => {
+                    const windowHeight = window.innerHeight;
+                    const elementTop = element.getBoundingClientRect().top;
+                    const elementVisible = 100;
+
+                    if (elementTop < windowHeight - elementVisible) {
+                        element.classList.add('visible');
+                    }
+                });
+            }
+
+            // Trigger once on load
+            setTimeout(() => {
+                reveals.forEach(el => el.classList.add('visible'));
+            }, 500);
+            
+            window.addEventListener('scroll', revealOnScroll);
+        });
+
+        // Heart Rain Effect
+        function rainHearts() {
+            const heartCount = 30; // Number of hearts per click
+            const container = document.body;
+
+            for (let i = 0; i < heartCount; i++) {
+                setTimeout(() => {
+                    const heart = document.createElement('div');
+                    heart.innerHTML = '<i class="fas fa-heart"></i>';
+                    heart.classList.add('heart');
+                    
+                    // Random positioning
+                    heart.style.left = Math.random() * 100 + 'vw';
+                    heart.style.animationDuration = (Math.random() * 2 + 3) + 's'; // 3-5s fall
+                    heart.style.fontSize = (Math.random() * 20 + 10) + 'px';
+                    
+                    // Random Colors (Red, Gold, White)
+                    const colors = ['#800020', '#d4af37', '#ffffff', '#ff0000'];
+                    heart.style.color = colors[Math.floor(Math.random() * colors.length)];
+
+                    container.appendChild(heart);
+
+                    // Remove after animation
+                    setTimeout(() => {
+                        heart.remove();
+                    }, 5000);
+                }, i * 100); // Stagger creation
+            }
+        }
+
+        // Automatic heart every few seconds
+        setInterval(() => {
+            const heart = document.createElement('div');
+            heart.innerHTML = '<i class="fas fa-heart"></i>';
+            heart.classList.add('heart');
+            heart.style.left = Math.random() * 100 + 'vw';
+            heart.style.animationDuration = '6s';
+            heart.style.opacity = '0.5';
+            document.body.appendChild(heart);
+            setTimeout(() => heart.remove(), 6000);
+        }, 2000);
+    </script>
+</body>
+</html>
